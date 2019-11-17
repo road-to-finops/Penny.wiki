@@ -4,10 +4,10 @@ To bring your EA Azure billing data into your Athena setup please follow the ins
 
 1. Login to your EA Portal and get your access keys
 
-Get your **Enrollment Number** and save it locally 
-[Enrollment](https://ea.azure.com/manage/enrollment)
+Get your **Enrolment Number** and save it locally 
+[Enrolment](https://ea.azure.com/manage/enrollment)
 
-Get your Enrollment Access Key from the API key location
+Get your Enrolment Access Key from the API key location
 
 [Download Usage Keys](https://ea.azure.com/report/downloadusage)
 
@@ -25,7 +25,7 @@ terraform plan
 terraform apply
 ```
 4. Create your azure table
-In aws run the 'azure_billing_tabel.sql' query to create your azure table. See below if you need guidenece. 
+In aws run the 'azure_billing_tabel.sql' query to create your azure table, you must rename the bucket to your penny bucket. See below if you need guidance. 
 
 [Getting Started - Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/getting-started.html)
 
