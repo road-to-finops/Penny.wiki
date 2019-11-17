@@ -22,7 +22,7 @@ terraform plan
 terraform apply
 ```
 5. Create your gcp table
-In aws run the 'gcp.sql' query to create your azure table. See below if you need guidance. 
+In aws run the 'gcp.sql' query to create your azure table, you must rename the bucket to your penny bucket. See below if you need guidance. 
 
 [Getting Started - Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/getting-started.html)
 
